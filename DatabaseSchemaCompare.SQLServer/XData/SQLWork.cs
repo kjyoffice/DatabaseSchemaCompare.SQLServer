@@ -89,7 +89,7 @@ namespace DatabaseSchemaCompare.SQLServer.XData
                         ELSE N'NO'
                     END
                 ) AS IS_NULLABLE,
-                C.[NAME] AS DATA_TYPE,
+                UPPER(C.[NAME]) AS DATA_TYPE,
                 B.MAX_LENGTH,
                 B.[PRECISION],
                 B.SCALE,
